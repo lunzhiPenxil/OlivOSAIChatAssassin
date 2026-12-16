@@ -1,0 +1,45 @@
+{
+  "$schema": "https://plugin.olivos.run/api/v1/feed/schemas/plugin-manifest.schema.json",
+  "schema_version": 1,
+  "namespace": "OlivOSAIChatAssassin",
+  "summary": "基于OpenAI兼容API的群聊AI助手，会收集聊天记录并择机加入群聊",
+  "description": "通过 OpenAI 兼容 API 接入群聊，收集聊天记录并选择合适时机参与对话，支持 OlivOS WebUI 可视化配置。",
+  "category": "entertainment",
+  "tags": ["ai", "openai", "chat", "群聊"],
+  "license": "AGPL-3.0-only",
+  "homepage": "https://github.com/lunzhiPenxil/OlivOSAIChatAssassin",
+  "repository": "https://github.com/lunzhiPenxil/OlivOSAIChatAssassin",
+  "docs": "https://github.com/lunzhiPenxil/OlivOSAIChatAssassin#readme",
+  "issues": "https://github.com/lunzhiPenxil/OlivOSAIChatAssassin/issues",
+  "maintainers": [
+    { "name": "lunzhiPenxil", "github": "lunzhiPenxil" }
+  ],
+  "compatibility": {
+    "min_olivos_svn": 190
+  },
+  "dependencies": {
+    "plugins": [],
+    "optional_plugins": [],
+    "conflicts": [],
+    "python": [
+      {
+        "package": "requests",
+        "import_name": "requests",
+        "optional": false,
+        "builtin_expected": true,
+        "reason": "调用 OpenAI 兼容 API"
+      },
+      {
+        "package": "Pillow",
+        "import_name": "PIL",
+        "optional": true,
+        "builtin_expected": true,
+        "reason": "WebUI 图像处理（可选）"
+      }
+    ]
+  },
+  "release": {
+    "asset_name": "OlivOSAIChatAssassin.opk"
+  },
+  "screenshots": ["resource/webui-display.png"]
+}
